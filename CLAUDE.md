@@ -19,7 +19,7 @@ python3 main.py
 python2 main.py   # still works
 
 # Build the browser bundle (needs tak installed; Python 3.12 in CI)
-pip install "tak @ git+https://github.com/Stephenson-Software/tak@9b539d8760e2c02cc262a7dcff6d0c541572ab71"
+pip install "tak @ git+https://github.com/Stephenson-Software/tak@v0.8.0"
 python3 web/build_zip.py          # writes web/index.html and web/game.zip
 
 # Serve it locally, cross-origin isolated

@@ -26,7 +26,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install tak (bundle builder + console runtime)
-        run: pip install "tak @ git+https://github.com/Stephenson-Software/tak@9b539d8760e2c02cc262a7dcff6d0c541572ab71"
+        run: pip install "tak @ git+https://github.com/Stephenson-Software/tak@v0.8.0"
       - name: Build the browser bundle
         run: python3 web/build_zip.py
       - name: The bundle holds the game and the console runtime
